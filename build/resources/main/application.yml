@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: compliance-rag
+  profiles:
+    active: dev
+
+aws:
+  region: us-east-1
+  bedrock:
+    embedding:
+      model-id: amazon.titan-embed-text-v2:0
+      dimensions: 1024
+      normalize: true
+    llm:
+      model-id: anthropic.claude-3-5-sonnet-20241022-v2:0
+      max-tokens: 2048
+      temperature: 0.1
+
+opensearch:
+  endpoint: https://your-domain.us-east-1.es.amazonaws.com
+  index-name: compliance-chunks
+  region: us-east-1
+
+rag:
+  chunking:
+    max-chunk-size: 800
+    overlap: 100
+  retrieval:
+    top-k: 5
+    similarity-threshold: 0.7
+  vector-store:
+    type: in-memory  # Options: in-memory, opensearch

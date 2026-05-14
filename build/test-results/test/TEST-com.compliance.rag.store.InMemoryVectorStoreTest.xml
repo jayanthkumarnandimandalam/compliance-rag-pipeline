@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.compliance.rag.store.InMemoryVectorStoreTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-05-14T05:14:23" hostname="BT-PF4RE4DW" time="0.22">
+  <properties/>
+  <testcase name="Should return empty list when no chunks match threshold" classname="com.compliance.rag.store.InMemoryVectorStoreTest" time="0.174"/>
+  <testcase name="Should filter by metadata" classname="com.compliance.rag.store.InMemoryVectorStoreTest" time="0.006"/>
+  <testcase name="Should find similar vectors with high cosine similarity" classname="com.compliance.rag.store.InMemoryVectorStoreTest" time="0.002"/>
+  <testcase name="Should store and retrieve chunks" classname="com.compliance.rag.store.InMemoryVectorStoreTest" time="0.002"/>
+  <testcase name="Should filter by similarity threshold" classname="com.compliance.rag.store.InMemoryVectorStoreTest" time="0.001"/>
+  <testcase name="Should clear all chunks" classname="com.compliance.rag.store.InMemoryVectorStoreTest" time="0.009"/>
+  <testcase name="Should respect top-K limit" classname="com.compliance.rag.store.InMemoryVectorStoreTest" time="0.005"/>
+  <testcase name="Hybrid search should boost results matching keywords" classname="com.compliance.rag.store.InMemoryVectorStoreTest" time="0.008"/>
+  <system-out><![CDATA[10:44:23.850 [Test worker] INFO com.compliance.rag.store.InMemoryVectorStore -- Vector store cleared
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
