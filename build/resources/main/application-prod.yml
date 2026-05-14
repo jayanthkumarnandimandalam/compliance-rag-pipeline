@@ -1,0 +1,26 @@
+# Prod profile: Uses OpenSearch for vector store + Cohere for embeddings
+# Full production configuration
+
+aws:
+  region: us-east-1
+  bedrock:
+    embedding:
+      model-id: cohere.embed-english-v3
+      dimensions: 1024
+      normalize: true
+    llm:
+      model-id: anthropic.claude-3-5-sonnet-20241022-v2:0
+      max-tokens: 4096
+      temperature: 0.0
+
+opensearch:
+  endpoint: https://compliance-rag-prod.us-east-1.es.amazonaws.com
+  index-name: compliance-chunks-prod
+  region: us-east-1
+
+rag:
+  vector-store:
+    type: opensearch
+  retrieval:
+    top-k: 5
+    similarity-threshold: 0.75

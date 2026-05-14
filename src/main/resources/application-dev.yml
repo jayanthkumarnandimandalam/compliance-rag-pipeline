@@ -1,0 +1,18 @@
+# Dev profile: Uses in-memory vector store (no AWS OpenSearch needed)
+# Good for local development and testing
+
+aws:
+  region: us-east-1
+  bedrock:
+    embedding:
+      model-id: amazon.titan-embed-text-v2:0
+      dimensions: 1024
+      normalize: true
+    llm:
+      model-id: anthropic.claude-3-5-sonnet-20241022-v2:0
+      max-tokens: 2048
+      temperature: 0.1
+
+rag:
+  vector-store:
+    type: in-memory
